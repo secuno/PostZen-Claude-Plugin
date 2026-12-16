@@ -1,4 +1,4 @@
-# PostZen plugin for Claude
+# PostZen.ai by Secuno: plugin for Claude
 
 The [PostZen](https://postzen.ai) plugin for Claude: a connection to the PostZen server (`https://app.postzen.ai/mcp`) and four skills. The plugin itself is the folder [`postzen`](postzen); its README is the text of the directory listing.
 
@@ -26,4 +26,4 @@ Changes to the server's tools need no release here. When a tool is added, rename
 
 ## License
 
-The files are under the [MIT license](LICENSE). The PostZen name and logo are not part of that license and remain the property of Secuno LLC.
+The files are under the [MIT license](LICENSE). The PostZen name and logo are not part of that license.

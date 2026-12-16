@@ -1,10 +1,10 @@
-# PostZen
+# PostZen.ai by Secuno
 
 Plan, schedule and publish social media posts, answer comments and messages, and see what works, from your PostZen workspace.
 
 ## What you need
 
-A [PostZen](https://postzen.ai) account with at least one connected channel. When you connect, you sign in to PostZen, choose the workspace, and choose the access: Read, or Read & write.
+A PostZen account at [postzen.ai](https://postzen.ai) with at least one connected channel. When you connect, you sign in to PostZen, choose the workspace, and choose the access: Read, or Read & write.
 
 ## What you can ask
 
