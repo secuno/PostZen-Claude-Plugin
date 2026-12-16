@@ -46,7 +46,7 @@ for (const name of skills) {
   const field = (key) => front.match(new RegExp(`^${key}: (.+)$`, 'm'))?.[1]
   check(field('name') === name, `${name}: the name must match its folder`)
   check(field('description')?.length <= 1024 && !field('description').includes(': '), `${name}: description up to 1024 characters, without ": "`)
-  check(`postzen-ai:${name}`.length <= 64, `${name}: name too long`)
+  check(`postzen-ai-by-secuno:${name}`.length <= 64, `${name}: name too long`)
   // Verbs our tools start with: a backticked word like these is a tool name.
   for (const [, word] of body.matchAll(/`([a-z]+_[a-z_]+)`/g)) {
     if (/^(get|list|create|update|delete|find|preview|reschedule|retry|duplicate|move|set|add|assign|mark|like|reply|upload)_/.test(word)) {
