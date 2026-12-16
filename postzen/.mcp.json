@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postzen": {
+      "type": "http",
+      "url": "https://app.postzen.ai/mcp"
+    }
+  }
+}

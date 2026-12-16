@@ -1,0 +1,15 @@
+{
+  "name": "postzen",
+  "displayName": "PostZen",
+  "version": "1.0.0",
+  "description": "Plan, schedule and publish social media posts, answer comments and messages, and see what works, from your PostZen workspace.",
+  "author": {
+    "name": "Secuno LLC",
+    "email": "support@postzen.ai",
+    "url": "https://postzen.ai"
+  },
+  "homepage": "https://postzen.ai",
+  "privacyPolicyUrl": "https://postzen.ai/privacy/",
+  "license": "MIT",
+  "keywords": ["social media", "scheduling", "publishing", "content calendar", "inbox", "analytics"]
+}
